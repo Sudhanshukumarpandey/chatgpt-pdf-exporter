@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Offline download check</title>
+  <link rel="stylesheet" href="export.css">
+  <script defer src="../shared/settings.js"></script>
+  <script defer src="../shared/sanitize.js"></script>
+  <script defer src="markdown.js"></script>
+  <script defer src="metrics.js"></script>
+  <script defer src="pdf.js"></script>
+  <script defer src="layout.js"></script>
+  <script defer src="export.js"></script>
+  <script defer src="sample.js"></script>
+
+</head>
+<body>
+  <aside>
+    <p role="status" aria-live="polite" id="status">Offline sample · No chat access</p>
+    <label><input id="dark" type="checkbox" checked> Dark PDF</label>
+    <button type="button" id="sample">Download sample PDF</button>
+  </aside>
+  <main>
+    <header><div class="eyebrow">Chat to PDF Exporter</div><h1>Routing example</h1></header>
+    <article class="user">
+      <div class="byline"><span class="role">You</span></div>
+      <div class="body">How does a packet move between two routers?</div>
+    </article>
+    <article class="assistant">
+      <div class="byline"><span class="role">ChatGPT</span></div>
+      <div class="body">
+        <h2>One hop at a time</h2>
+        <p>Router A checks the destination and chooses Router B as the next hop.</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 155" width="620" height="155">
+          <rect width="620" height="155" fill="#f0f7f6"/>
+          <rect x="40" y="35" width="185" height="85" rx="12" fill="#155c54"/>
+          <rect x="395" y="35" width="185" height="85" rx="12" fill="#306098"/>
+          <path fill="#165d56" d="M245 74H351V63L373 78 351 93V82H245Z"/>
+          <g font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle">
+            <text x="132" y="86">Router A</text><text x="488" y="86">Router B</text>
+          </g>
+        </svg>
+        <p>Router B then decides where the packet goes next.</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

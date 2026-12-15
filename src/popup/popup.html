@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Chat to PDF Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="../shared/settings.js"></script>
+  <script defer src="../shared/sanitize.js"></script>
+  <script defer src="../export/metrics.js"></script>
+  <script defer src="../export/pdf.js"></script>
+  <script defer src="../export/layout.js"></script>
+  <script defer src="../export/markdown.js"></script>
+  <script defer src="../export/export.js"></script>
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <img src="../../icons/48.png" width="36" height="36" alt="">
+    <h1>Chat to PDF Exporter</h1>
+    <button id="settings" type="button" aria-label="Export settings" title="Export settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h6m4 0h8M3 17h10m4 0h4"/><circle cx="11" cy="7" r="2.4"/><circle cx="15" cy="17" r="2.4"/></svg>
+    </button>
+  </header>
+  <main>
+    <fieldset id="scope">
+      <legend>Messages</legend>
+      <label><input type="radio" name="scope" value="all" checked> Entire chat</label>
+      <label><input type="radio" name="scope" id="choose" value="some"> Select messages</label>
+    </fieldset>
+    <section hidden id="picker" aria-label="Choose messages">
+      <label class="all"><input type="checkbox" id="all" checked> <span id="count">Select all</span></label>
+      <div id="messages"></div>
+    </section>
+    <fieldset class="output">
+      <legend>PDF appearance</legend>
+      <label><input type="checkbox" id="dark" checked> Dark PDF</label>
+      <label><input type="checkbox" id="fast" checked aria-describedby="detail"> Faster export</label>
+      <p id="detail">Faster export reduces image resolution. Text stays sharp.</p>
+    </fieldset>
+    <p id="status" role="status" aria-live="polite"></p>
+    <button type="button" id="pdf" class="primary">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+      Download PDF
+    </button>
+    <button type="button" id="md">Export to Markdown</button>
+    <p class="note" id="summary">Processed locally on this device</p>
+  </main>
+</body>
+</html>

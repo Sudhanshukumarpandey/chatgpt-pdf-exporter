@@ -1,0 +1,6 @@
+body { margin:8vh auto; width:min(440px,94vw); border:1px solid var(--line); border-radius:16px }
+main { padding:24px }
+label { font-weight:600 }
+select { width:100%; border:1px solid var(--line); padding:10px;
+  font:inherit; margin:0 0 10px; border-radius:8px; background:var(--soft); color:inherit }
+button { margin-top:12px }

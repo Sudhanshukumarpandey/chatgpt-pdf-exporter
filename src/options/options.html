@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Export settings · Chat to PDF Exporter</title>
+  <link rel="stylesheet" href="../popup/popup.css">
+  <link rel="stylesheet" href="options.css">
+  <script defer src="../shared/settings.js"></script>
+  <script defer src="options.js"></script>
+</head>
+<body>
+  <header><img src="../../icons/48.png" alt="" width="36" height="36"><h1>Export settings</h1></header>
+  <main>
+    <label for="paper">Paper size</label>
+    <select id="paper"><option>A4</option><option>Letter</option></select>
+    <label for="size">PDF text size</label>
+    <select id="size">
+      <option value="10">10 pt</option><option value="11" selected>11 pt</option>
+      <option value="12">12 pt</option><option value="14">14 pt</option>
+    </select>
+    <label><input id="timestamps" type="checkbox"> Include message timestamps</label>
+    <p>Only messages with a date and time supplied by ChatGPT can show a timestamp. The export date always appears.</p>
+    <button type="button" class="primary" id="save" disabled>Save settings</button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

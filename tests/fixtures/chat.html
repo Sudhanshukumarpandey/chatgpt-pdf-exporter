@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; img-src data:; base-uri 'none'">
+  <title>Network notes - ChatGPT</title>
+  <link rel="stylesheet" href="../../src/export/export.css">
+  <script defer src="../mock.js"></script>
+  <script defer src="../../src/content/extractor.js"></script>
+  <script defer src="../../src/shared/sanitize.js"></script>
+  <script defer src="../../src/shared/settings.js"></script>
+  <script defer src="../../src/export/markdown.js"></script>
+  <script defer src="../../src/export/metrics.js"></script>
+  <script defer src="../../src/export/pdf.js"></script>
+  <script defer src="../../src/export/layout.js"></script>
+  <script defer src="../../src/export/export.js"></script>
+  <script defer src="../tests.js"></script>
+</head>
+<body>
+  <aside><p id="status">PDF export tests</p></aside>
+  <div id="results" role="status"></div>
+  <!-- Anonymized layout with separate accessibility labels, no data-turn attributes. -->
+  <div id="speaker-fixture">
+    <div><h4 class="sr-only m-0"><span>You said:</span><span>You</span></h4>
+      <div class="group/user-message"><div class="whitespace-pre-wrap">What is a route?</div>
+      <button>Share prompt</button></div>
+    </div>
+    <div><span></span><div><h4 class="sr-only m-0"><span>ChatGPT said:</span><span>ChatGPT</span></h4>
+      <div><div><p>A route is a path.</p><button>Copy</button><p>Second paragraph.</p>
+      <pre><code>a &lt; b</code></pre></div></div>
+    </div></div>
+    <div><h4 class="sr-only">Latest response</h4><p>Composer text</p></div>
+    <div aria-hidden="true"><h4 class="sr-only">You said:</h4><div>Hidden branch</div></div>
+  </div>
+  <main>
+    <header><div class="eyebrow">ChatGPT conversation</div><h1></h1><div id="meta"></div></header>
+    <div id="thread"></div>
+    <div id="media-fixture"><p>Before diagram</p><button><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MjAiIGhlaWdodD0iMTU1IiB2aWV3Qm94PSIwIDAgNjIwIDE1NSI+PHJlY3Qgd2lkdGg9IjYyMCIgaGVpZ2h0PSIxNTUiIGZpbGw9IiNmMGY3ZjYiLz48cmVjdCB4PSI0MCIgeT0iMzUiIHdpZHRoPSIxODUiIGhlaWdodD0iODUiIHJ4PSIxMiIgZmlsbD0iIzE1NWM1NCIvPjxyZWN0IHg9IjM5NSIgeT0iMzUiIHdpZHRoPSIxODUiIGhlaWdodD0iODUiIHJ4PSIxMiIgZmlsbD0iIzMwNjA5OCIvPjxwYXRoIGZpbGw9IiMxNjVkNTYiIGQ9Ik0yNDUgNzRIMzUxVjYzTDM3MyA3OCAzNTEgOTNWODJIMjQ1WiIvPjxnIGZvbnQtZmFtaWx5PSJBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0id2hpdGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjx0ZXh0IHg9IjEzMiIgeT0iODYiPlJvdXRlciBBPC90ZXh0Pjx0ZXh0IHg9IjQ4OCIgeT0iODYiPlJvdXRlciBCPC90ZXh0PjwvZz48L3N2Zz4=" width="620" height="155" alt="Routing example"></button><p>After diagram</p><img width="120" height="90" alt="Photo of a switch"><img width="12" height="12" alt="Icon"></div>
+    <div id="fixture">
+      <article data-testid="conversation-turn-1" data-turn="user">
+        <div data-message-author-role="user"><div class="whitespace-pre-wrap">Explain routing.
+Compare A &amp; B.</div><button>Copy</button></div>
+      </article>
+      <article data-testid="conversation-turn-2" data-turn="assistant">
+        <time datetime="2026-03-01T10:01:00Z"></time>
+        <div data-message-author-role="assistant">
+          <div class="markdown"><h2>Routing in practice</h2><p>A <strong>router</strong> forwards packets.</p>
+            <ul><li>Read the destination.</li><li>Choose the next hop.</li></ul>
+            <pre><div>Python<button>Copy code</button></div><code>if a &lt; b:
+    print("next")</code></pre>
+            <blockquote>Check the destination first.</blockquote>
+            <table><thead><tr><th>Path</th><th>Cost</th></tr></thead><tbody><tr><td>A</td><td>2</td></tr></tbody></table>
+          </div>
+          <div class="markdown"><p>Use <code>cost</code> to compare paths.</p>
+            <p><span class="katex"><annotation encoding="application/x-tex">\boxed{\text{Agent = Architecture + Program}}</annotation></span></p>
+            <p><span class="katex"><annotation encoding="application/x-tex">f:P^*\rightarrow A</annotation></span></p>
+          </div>
+        </div>
+      </article>
+      <article hidden data-turn="user"><div data-message-author-role="user">Inactive branch</div></article>
+      <article data-turn="user" data-testid="conversation-turn-3"><div class="whitespace-pre-wrap">धन्यवाद</div></article>
+    </div>
+  </main>
+</body>
+</html>
